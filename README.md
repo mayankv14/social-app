@@ -4,7 +4,7 @@ Frontend:
 https://social-app-1-jjca.onrender.com
 
 Backend:
-https://social-app-lrrr.onrender.com
+https://social-app-1rrr.onrender.com/
 
 # Social Media App
 
