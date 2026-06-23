@@ -1,3 +1,11 @@
+## Live Demo
+
+Frontend:
+https://social-app-1-jjca.onrender.com
+
+Backend:
+https://social-app-lrrr.onrender.com
+
 # Social Media App
 
 A full-stack social media application where users can:
