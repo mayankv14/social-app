@@ -1,0 +1,46 @@
+.create-post-card {
+    background: white;
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+
+    border: 1px solid #ddd;
+    border-radius: 12px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.create-post-card h3 {
+    margin-bottom: 15px;
+}
+
+ .create-post-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.create-post-card button {
+    align-self: flex-end;
+}
+
+.create-post-card input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.create-post-card textarea {
+    width: 100%;
+    min-height: 100px;
+
+    padding: 12px;
+    margin-bottom: 10px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    resize: none;
+    font-size: 16px;
+}
